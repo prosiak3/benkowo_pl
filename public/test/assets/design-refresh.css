@@ -60,7 +60,11 @@
 .season-preview h3 { margin: 0; font-size: clamp(2.1rem,5vw,4rem); }
 .season-preview > p { max-width: 52ch; }
 .season-preview figure, .lifestyle-preview { margin: 1rem 0 0; }
+.season-frame { overflow:hidden; border-radius:.65rem; }
 .season-preview img, .lifestyle-preview img { display:block; width:100%; height:auto; aspect-ratio: 16 / 9; object-fit:cover; border-radius:.65rem; }
+.season-preview [data-garden-season="spring"] img { transform:scale(1.045); transform-origin:23% 47%; }
+.season-preview [data-garden-season="summer"] img { transform:scale(1.085); transform-origin:81% 46%; }
+.season-preview [data-garden-season="winter"] img { transform:scale(1.055); transform-origin:59% 70%; }
 .lifestyle-preview { max-width:42rem; margin-top:2rem; }
 .season-preview figcaption, .lifestyle-preview figcaption { margin-top:.65rem; font-size:.86rem; }
 .season-controls { display:flex; flex-wrap:wrap; gap:.55rem; border:0; margin:0; padding:0; min-width:0; }
