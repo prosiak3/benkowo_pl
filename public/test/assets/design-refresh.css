@@ -48,7 +48,34 @@
 .plan-body { min-width: 0; }
 .plan h3 { min-height: 2.1em; font-size: clamp(1.7rem, 2.4vw, 2.15rem); }
 .plan-description { line-height: 1.5; }
-.plan-more { margin-top: 1.2rem; }
+.plan-body > :has(+ .plan-more) { margin-bottom: 1.2rem; }
+.plan-body > .plan-more { margin-top: auto; }
+.authentic-walks { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin-top: 2rem; }
+.authentic-walks figure { margin: 0; min-width: 0; }
+.authentic-walks video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: .65rem; background: #171a17; }
+.authentic-walks figcaption { margin-top: .6rem; }
+.concept-gallery.authentic-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); grid-auto-rows: auto; }
+.authentic-gallery figure:nth-child(n) { grid-column: auto; grid-row: auto; min-height: 0; aspect-ratio: 16 / 10; }
+.season-preview { margin-top: clamp(2.5rem, 6vw, 5rem); }
+.season-preview h3 { margin: 0; font-size: clamp(2.1rem,5vw,4rem); }
+.season-preview > p { max-width: 52ch; }
+.season-preview figure, .lifestyle-preview { margin: 1rem 0 0; }
+.season-preview img, .lifestyle-preview img { display:block; width:100%; height:auto; aspect-ratio: 16 / 9; object-fit:cover; border-radius:.65rem; }
+.lifestyle-preview { max-width:42rem; margin-top:2rem; }
+.season-preview figcaption, .lifestyle-preview figcaption { margin-top:.65rem; font-size:.86rem; }
+.season-controls { display:flex; flex-wrap:wrap; gap:.55rem; border:0; margin:0; padding:0; min-width:0; }
+.season-controls legend { margin-bottom:.55rem; }
+.season-controls label { display:inline-flex; align-items:center; gap:.3rem; min-height:2.75rem; border:1px solid currentColor; padding:.35rem .65rem; border-radius:999px; cursor:pointer; }
+.season-controls input { accent-color:#d58b68; }
+.season-controls label:has(:checked) { background:#f2ebda; color:#272520; }
+.season-controls label:has(:focus-visible) { outline:2px solid #d58b68; outline-offset:3px; }
+.season-preview [data-garden-season] { display:none; }
+.season-preview:has([value="spring"]:checked) [data-garden-season="spring"],
+.season-preview:has([value="summer"]:checked) [data-garden-season="summer"],
+.season-preview:has([value="autumn"]:checked) [data-garden-season="autumn"],
+.season-preview:has([value="winter"]:checked) [data-garden-season="winter"] { display:block; }
+@media (max-width: 44rem) { .authentic-walks { grid-template-columns: 1fr; } }
+@media (max-width: 44rem) { .concept-gallery.authentic-gallery { grid-template-columns: 1fr; } }
 .plan-video { margin-top: .7rem; }
 .plan-video .youtube-poster, .plan-video .youtube-meta, .plan-video .youtube-note { display: none; }
 .plan-video .youtube-fallback { margin: 0; font-weight: 700; }

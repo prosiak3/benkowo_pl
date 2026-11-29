@@ -530,7 +530,7 @@
   </style>
   <link rel="stylesheet" href="/test/assets/editorial-home.css">
   <link rel="stylesheet" href="/test/assets/theme-preview.css">
-  <link rel="stylesheet" href="/test/assets/design-refresh.css">
+  <link rel="stylesheet" href="/test/assets/design-refresh.css?v=20261129">
   <link rel="stylesheet" href="/test/assets/occasion-guide.css?v=20260928-2">
   <script type="application/ld+json">
     {
@@ -674,16 +674,34 @@
           </article>
         </div>
         <div class="concept-gallery-head">
-          <div><p class="eyebrow">Obraz pobytu</p><h3 class="display">Tu każda część dnia ma swoje miejsce.</h3></div>
-          <p>Wspólny stół, dwa niezależne domy, sauna i wieczór przy ogniu. To wizualizacje nastroju i sposobu korzystania z siedliska — prawdziwe zdjęcia wnętrz Benkowa dodamy po sesji.</p>
+          <div><p class="eyebrow">Prawdziwe ujęcia</p><h3 class="display">Od wspólnego stołu do ogrodu.</h3></div>
+          <p>Zbierzcie się przy długim stole, poczytajcie przy kaflowym kominku albo zabierzcie kawę na przeszkloną werandę. W ogrodzie przejdźcie od zjeżdżalni do stołów pod wiatą.</p>
         </div>
-        <div class="concept-gallery" aria-label="Wizualizacje sposobu korzystania z przestrzeni Benkowa">
-          <figure><img src="/test/assets/concept/rodzinne-swieta.webp" alt="Wizualizacja wielopokoleniowej rodziny przy świątecznym stole w drewnianym wnętrzu" loading="lazy"><figcaption><span class="gallery-name">Wspólny stół</span><span class="gallery-note">Wizualizacja poglądowa · nie jest zdjęciem Benkowa</span></figcaption></figure>
-          <figure><img src="/test/assets/concept/dom-ogrodowy.webp" alt="Koncepcyjna wizualizacja sypialni i poddasza drugiego domu" loading="lazy"><figcaption><span class="gallery-name">Dom Ogrodowy</span><span class="gallery-note">Wizualizacja poglądowa · nie jest zdjęciem Benkowa</span></figcaption></figure>
-          <figure><img src="/test/assets/concept/sauna-zima.webp" alt="Koncepcyjna wizualizacja wolnostojącej sauny zimą" loading="lazy"><figcaption><span class="gallery-name">Sauna</span><span class="gallery-note">Wizualizacja poglądowa · nie jest zdjęciem Benkowa</span></figcaption></figure>
-          <figure><img src="/test/assets/concept/wiata-ognisko.webp" alt="Koncepcyjna wizualizacja wiaty i miejsca na ognisko" loading="lazy"><figcaption><span class="gallery-name">Wiata i ognisko</span><span class="gallery-note">Wizualizacja poglądowa · nie jest zdjęciem Benkowa</span></figcaption></figure>
-          <figure><img src="/test/assets/concept/rodzina-w-ogrodzie.webp" alt="Wizualizacja rodziny spędzającej wspólne popołudnie w ogrodzie" loading="lazy"><figcaption><span class="gallery-name">Ogród</span><span class="gallery-note">Wizualizacja poglądowa · nie jest zdjęciem Benkowa</span></figcaption></figure>
+        <div class="authentic-walks" aria-label="Krótkie filmy z Benkowa">
+          <figure><video controls preload="none" playsinline poster="/test/assets/real/weranda-akwarium.webp" aria-labelledby="main-house-video"><source src="/test/assets/real/dom-glowny.mp4" type="video/mp4"></video><figcaption id="main-house-video">Zajrzyj do Domu Głównego · 7 sekund, bez dźwięku</figcaption></figure>
+          <figure><video controls preload="none" playsinline poster="/test/assets/real/wiata.webp" aria-labelledby="garden-video"><source src="/test/assets/real/ogrod.mp4" type="video/mp4"></video><figcaption id="garden-video">Przejdź się po ogrodzie · 29 sekund, bez dźwięku</figcaption></figure>
         </div>
+        <div class="concept-gallery authentic-gallery" aria-label="Prawdziwe ujęcia Benkowa">
+          <figure><img src="/test/assets/real/dom-od-ulicy.webp" alt="Drewniana elewacja Domu Głównego od ulicy Stoczek" loading="lazy"><figcaption><span class="gallery-name">Dom Główny od ulicy</span><span class="gallery-note">Prawdziwe ujęcie Benkowa</span></figcaption></figure>
+          <figure><img src="/test/assets/real/weranda-akwarium.webp" alt="Fotele i widok na ogród przez szyby werandy" loading="lazy"><figcaption><span class="gallery-name">Przeszklona weranda</span><span class="gallery-note">Prawdziwe ujęcie Benkowa</span></figcaption></figure>
+          <figure><img src="/test/assets/real/kominek-kaflowy.webp" alt="Biały kaflowy kominek obok jadalni" loading="lazy"><figcaption><span class="gallery-name">Kaflowy kominek</span><span class="gallery-note">Prawdziwe ujęcie Benkowa</span></figcaption></figure>
+          <figure><img src="/test/assets/real/wiata.webp" alt="Drewniana wiata ze stołami i ławami w ogrodzie" loading="lazy"><figcaption><span class="gallery-name">Stoły pod wiatą</span><span class="gallery-note">Prawdziwe ujęcie Benkowa</span></figcaption></figure>
+        </div>
+        <div class="season-preview" aria-labelledby="season-heading">
+          <h3 class="display" id="season-heading">Jeden ogród, cztery pory roku</h3>
+          <p>Wybierz porę planowanego pobytu. Zdjęcie z listopada jest prawdziwe, a pozostałe widoki to wizualizacje przygotowane na podstawie tego samego kadru.</p>
+          <fieldset class="season-controls"><legend>Pora roku</legend>
+            <label><input type="radio" name="garden-season" value="spring"> <span>Wiosna</span></label>
+            <label><input type="radio" name="garden-season" value="summer"> <span>Lato</span></label>
+            <label><input type="radio" name="garden-season" value="autumn" checked> <span>Jesień</span></label>
+            <label><input type="radio" name="garden-season" value="winter"> <span>Zima</span></label>
+          </fieldset>
+          <figure data-garden-season="spring"><img src="/test/assets/real/wiata-spring.webp" width="1060" height="596" alt="Wiosna: Młode liście i kwitnące drzewa" loading="lazy"><figcaption><strong>Wizualizacja sezonowa AI</strong> · Młode liście i kwitnące drzewa</figcaption></figure>
+          <figure data-garden-season="summer"><img src="/test/assets/real/wiata-summer.webp" width="1060" height="596" alt="Lato: Cień winorośli i dojrzałe kiście pod koniec lata" loading="lazy"><figcaption><strong>Wizualizacja sezonowa AI</strong> · Cień winorośli i dojrzałe kiście pod koniec lata</figcaption></figure>
+          <figure data-garden-season="autumn"><img src="/test/assets/real/wiata.webp" width="1060" height="596" alt="Jesień: Prawdziwy ogród pod koniec listopada" loading="lazy"><figcaption><strong>Prawdziwe ujęcie Benkowa</strong> · Prawdziwy ogród pod koniec listopada</figcaption></figure>
+          <figure data-garden-season="winter"><img src="/test/assets/real/wiata-winter.webp" width="1060" height="596" alt="Zima: Ogród w śniegu — pokrywa śnieżna zależy od pogody" loading="lazy"><figcaption><strong>Wizualizacja sezonowa AI</strong> · Ogród w śniegu — pokrywa śnieżna zależy od pogody</figcaption></figure>
+        </div>
+        <figure class="lifestyle-preview"><img src="/test/assets/real/wspolny-stol-wizualizacja.webp" width="1060" height="596" alt="Fikcyjni goście piją herbatę przy stole w jadalni" loading="lazy"><figcaption>Herbata przy wspólnym stole · wizualizacja AI na podstawie ujęcia wnętrza, z fikcyjnymi gośćmi.</figcaption></figure>
         <div class="estate-plan">
           <div class="estate-plan-copy">
             <div><p class="eyebrow">Poznaj całą posesję</p><h3 class="display section-title">Od bramy aż po świerkowy lasek.</h3></div>

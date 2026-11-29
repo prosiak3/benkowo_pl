@@ -530,7 +530,7 @@
   </style>
   <link rel="stylesheet" href="/test/assets/editorial-home.css">
   <link rel="stylesheet" href="/test/assets/theme-preview.css">
-  <link rel="stylesheet" href="/test/assets/design-refresh.css">
+  <link rel="stylesheet" href="/test/assets/design-refresh.css?v=20261129">
   <link rel="stylesheet" href="/test/assets/occasion-guide.css?v=20260928-2">
   <script type="application/ld+json">
     {
@@ -674,16 +674,34 @@
           </article>
         </div>
         <div class="concept-gallery-head">
-          <div><p class="eyebrow">A picture of your stay</p><h3 class="display">Every part of the day has its place here.</h3></div>
-          <p>A shared table, two independent houses, the sauna and an evening by the fire. These concept images show the mood and ways of using the homestead — actual Benkowo interior photography will follow after the photo shoot.</p>
+          <div><p class="eyebrow">Actual views</p><h3 class="display">From the shared table to the garden.</h3></div>
+          <p>Meet around the long table, read by the tiled fireplace or take your coffee to the glazed veranda. Outside, follow the garden path from the slide to the sheltered tables.</p>
         </div>
-        <div class="concept-gallery" aria-label="Concept views of how Benkowo's spaces may be used">
-          <figure><img src="/test/assets/concept/rodzinne-swieta.webp" alt="Illustrative concept of a multigenerational family sharing a Christmas meal in a wooden interior" loading="lazy"><figcaption><span class="gallery-name">Around one table</span><span class="gallery-note">Concept image · not a photograph of Benkowo</span></figcaption></figure>
-          <figure><img src="/test/assets/concept/dom-ogrodowy.webp" alt="Concept view of the Garden House bedroom and loft" loading="lazy"><figcaption><span class="gallery-name">Garden House</span><span class="gallery-note">Concept image · not a photograph of Benkowo</span></figcaption></figure>
-          <figure><img src="/test/assets/concept/sauna-zima.webp" alt="Concept view of a freestanding sauna in winter" loading="lazy"><figcaption><span class="gallery-name">Sauna</span><span class="gallery-note">Concept image · not a photograph of Benkowo</span></figcaption></figure>
-          <figure><img src="/test/assets/concept/wiata-ognisko.webp" alt="Concept view of the shelter and bonfire area" loading="lazy"><figcaption><span class="gallery-name">Shelter and bonfire</span><span class="gallery-note">Concept image · not a photograph of Benkowo</span></figcaption></figure>
-          <figure><img src="/test/assets/concept/rodzina-w-ogrodzie.webp" alt="Illustrative concept of a family spending an afternoon together in a garden" loading="lazy"><figcaption><span class="gallery-name">Garden</span><span class="gallery-note">Concept image · not a photograph of Benkowo</span></figcaption></figure>
+        <div class="authentic-walks" aria-label="Short videos of Benkowo">
+          <figure><video controls preload="none" playsinline poster="/test/assets/real/weranda-akwarium.webp" aria-labelledby="main-house-video"><source src="/test/assets/real/dom-glowny.mp4" type="video/mp4"></video><figcaption id="main-house-video">Inside the Main House · 7 seconds, no audio</figcaption></figure>
+          <figure><video controls preload="none" playsinline poster="/test/assets/real/wiata.webp" aria-labelledby="garden-video"><source src="/test/assets/real/ogrod.mp4" type="video/mp4"></video><figcaption id="garden-video">A walk through the garden · 29 seconds, no audio</figcaption></figure>
         </div>
+        <div class="concept-gallery authentic-gallery" aria-label="Actual Benkowo views">
+          <figure><img src="/test/assets/real/dom-od-ulicy.webp" alt="Timber facade of the Main House seen from Stoczek Street" loading="lazy"><figcaption><span class="gallery-name">Main House from the street</span><span class="gallery-note">Actual Benkowo view</span></figcaption></figure>
+          <figure><img src="/test/assets/real/weranda-akwarium.webp" alt="Chairs and a view of the garden through the veranda windows" loading="lazy"><figcaption><span class="gallery-name">The glazed veranda</span><span class="gallery-note">Actual Benkowo view</span></figcaption></figure>
+          <figure><img src="/test/assets/real/kominek-kaflowy.webp" alt="A white tiled fireplace next to the dining area" loading="lazy"><figcaption><span class="gallery-name">The tiled fireplace</span><span class="gallery-note">Actual Benkowo view</span></figcaption></figure>
+          <figure><img src="/test/assets/real/wiata.webp" alt="A timber shelter with tables and benches in the garden" loading="lazy"><figcaption><span class="gallery-name">Tables under the shelter</span><span class="gallery-note">Actual Benkowo view</span></figcaption></figure>
+        </div>
+        <div class="season-preview" aria-labelledby="season-heading">
+          <h3 class="display" id="season-heading">One garden, four seasons</h3>
+          <p>Choose the season you’re planning to visit. The November image is real; the other views are seasonal visualisations based on the same shot.</p>
+          <fieldset class="season-controls"><legend>Season</legend>
+            <label><input type="radio" name="garden-season" value="spring"> <span>Spring</span></label>
+            <label><input type="radio" name="garden-season" value="summer"> <span>Summer</span></label>
+            <label><input type="radio" name="garden-season" value="autumn" checked> <span>Autumn</span></label>
+            <label><input type="radio" name="garden-season" value="winter"> <span>Winter</span></label>
+          </fieldset>
+          <figure data-garden-season="spring"><img src="/test/assets/real/wiata-spring.webp" width="1060" height="596" alt="Spring: Fresh leaves and garden blossoms" loading="lazy"><figcaption><strong>AI seasonal visualisation</strong> · Fresh leaves and garden blossoms</figcaption></figure>
+          <figure data-garden-season="summer"><img src="/test/assets/real/wiata-summer.webp" width="1060" height="596" alt="Summer: Late-summer shade and ripe grapes" loading="lazy"><figcaption><strong>AI seasonal visualisation</strong> · Late-summer shade and ripe grapes</figcaption></figure>
+          <figure data-garden-season="autumn"><img src="/test/assets/real/wiata.webp" width="1060" height="596" alt="Autumn: The actual garden in late November" loading="lazy"><figcaption><strong>Actual Benkowo view</strong> · The actual garden in late November</figcaption></figure>
+          <figure data-garden-season="winter"><img src="/test/assets/real/wiata-winter.webp" width="1060" height="596" alt="Winter: A snowy winter day; snow is not guaranteed" loading="lazy"><figcaption><strong>AI seasonal visualisation</strong> · A snowy winter day; snow is not guaranteed</figcaption></figure>
+        </div>
+        <figure class="lifestyle-preview"><img src="/test/assets/real/wspolny-stol-wizualizacja.webp" width="1060" height="596" alt="Fictional guests having tea at the dining table" loading="lazy"><figcaption>Tea together · AI visualisation based on the original interior, with fictional guests.</figcaption></figure>
         <div class="estate-plan">
           <div class="estate-plan-copy">
             <div><p class="eyebrow">Explore the whole property</p><h3 class="display section-title">From the gate to the spruce grove.</h3></div>
