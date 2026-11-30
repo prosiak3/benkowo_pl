@@ -50,7 +50,9 @@
 .plan-description { line-height: 1.5; }
 .plan-body > :has(+ .plan-more) { margin-bottom: 1.2rem; }
 .plan-body > .plan-more { margin-top: auto; }
-.authentic-walks { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin-top: 2rem; }
+.stay-inspiration { margin-top: clamp(2.5rem, 6vw, 5rem); }
+.stay-inspiration > p { max-width: 55ch; }
+.authentic-walks { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin-top: 2rem; }
 .authentic-walks figure { margin: 0; min-width: 0; }
 .authentic-walks video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: .65rem; background: #171a17; }
 .authentic-walks figcaption { margin-top: .6rem; }
@@ -78,6 +80,7 @@
 .season-preview:has([value="summer"]:checked) [data-garden-season="summer"],
 .season-preview:has([value="autumn"]:checked) [data-garden-season="autumn"],
 .season-preview:has([value="winter"]:checked) [data-garden-season="winter"] { display:block; }
+@media (max-width: 62rem) { .authentic-walks { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media (max-width: 44rem) { .authentic-walks { grid-template-columns: 1fr; } }
 @media (max-width: 44rem) { .concept-gallery.authentic-gallery { grid-template-columns: 1fr; } }
 .plan-video { margin-top: .7rem; }
