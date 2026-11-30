@@ -1,0 +1,11 @@
+.stay-story { padding-block: clamp(2.5rem, 6vw, 5rem); color: #f5f1e7; background: #242c23; }
+.stay-story h2 { margin: .35rem 0 .65rem; font: 600 clamp(2.2rem, 5.2vw, 4.25rem)/1.03 var(--serif, Georgia); }
+.stay-story > .shell > p { max-width: 58ch; margin: 0 0 1.5rem; color: #e1decf; }
+.stay-story .eyebrow { color: #e2be9c; }
+.stay-story-grid { display: grid; gap: .8rem; grid-template-columns: 1.65fr 1fr; }
+.stay-story-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.stay-story figure { min-width: 0; margin: 0; }
+.stay-story img, .stay-story video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #141b14; border-radius: .65rem; }
+.stay-story-gallery img { aspect-ratio: 1 / 1; }
+.stay-story figcaption { padding-top: .55rem; color: #e1decf; font-size: .86rem; line-height: 1.4; }
+@media(max-width: 49rem) { .stay-story-grid { grid-template-columns: 1fr; } }
