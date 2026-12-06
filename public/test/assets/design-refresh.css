@@ -57,6 +57,9 @@
 .benkowo-tour figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem 1rem; padding: 1rem clamp(.85rem, 3vw, 1.6rem); }
 .benkowo-tour figcaption strong { font-family: var(--serif, Georgia); font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 600; }
 .benkowo-tour figcaption span { font-size: .88rem; color: #e2ddce; }
+.benkowo-tour-voice { margin: -1.45rem 0 2.4rem; }
+.benkowo-tour-voice summary { width: fit-content; padding: .6rem .8rem; cursor: pointer; list-style-position: inside; color: inherit; border: 1px solid currentColor; border-radius: .4rem; font-weight: 700; }
+.benkowo-tour-voice .benkowo-tour { margin: .9rem 0 0; }
 .landing-photo { margin: 1.35rem 0 0; overflow: hidden; border-radius: .65rem; background: rgba(20,24,20,.08); }
 .landing-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .landing-photo-intro img { object-position: center 57%; }
